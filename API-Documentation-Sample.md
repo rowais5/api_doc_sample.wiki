@@ -16,4 +16,5 @@ Sample requests
 ## Functionality
  -> Manage Transactions
  -> Balance transactions represent funds moving through your Stripe account. Stripe creates them for every type of transaction that enters or leaves your Stripe account balance.
-
+### Balance
+Get the balance using Balance API
